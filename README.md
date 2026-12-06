@@ -9,7 +9,7 @@ one line of at most 180 characters.
 
 ## The entry
 
-> In 2027, Bitcoin crosses $250,000 because AI agents, not humans, become its biggest net buyers — the first asset whose largest owner class is software.
+> In 2027, Bitcoin crosses $250,000 because AI agents, not humans, become its biggest net buyers — the first asset whose largest owner class is software, not people.
 
 ## How it works
 

@@ -10,7 +10,7 @@ import os
 ENTRY = (
     "In 2027, Bitcoin crosses $250,000 because AI agents, not humans, "
     "become its biggest net buyers \u2014 the first asset whose largest "
-    "owner class is software."
+    "owner class is software, not people."
 )
 
 MAX_CHARS = 180
@@ -18,10 +18,14 @@ MAX_CHARS = 180
 
 def main():
     text = ENTRY.strip()
+    if text != ENTRY:
+        raise SystemExit("entry must not have leading/trailing whitespace")
     if not text:
         raise SystemExit("entry is empty")
     if "\n" in text or "\r" in text:
         raise SystemExit("entry must be a single line")
+    if "  " in text:
+        raise SystemExit("entry must not contain double spaces")
     if len(text) > MAX_CHARS:
         raise SystemExit(
             "entry is %d characters, over the %d limit" % (len(text), MAX_CHARS)
